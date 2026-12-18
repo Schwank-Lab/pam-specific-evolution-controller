@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "pam-specific-evolution-controller"
+version = "1.0.0"
+description = "Robot protocol and stringency controller for high-throughput PRANCE on a Hamilton STAR"
+authors = ["Schwank Lab"]
+license = "MIT"
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.13"
+numpy = "^1.26.4"
+pandas = "^2.2.2"
+requests = "^2.31.0"
+python-dotenv = "^1.0.1"
+pyhamilton = { git = "https://github.com/melkonyan/pyhamilton.git", rev = "257d6c017f" }
+# Fork of python-pushover that runs on Python 3.10+.
+python-pushover = { git = "https://github.com/SmileyJoe/python-pushover.git", rev = "6fe7819" }
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.2.0"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

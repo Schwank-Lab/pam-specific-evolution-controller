@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# run output, written next to the code by the protocols
+runs/
+test_runs/
+state/
+tmp/
+log/
+*.res
+
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
